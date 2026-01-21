@@ -1,17 +1,19 @@
 # Hi, I'm Ifeoluwa 👋
 
-I'm a passionate **software-developer** specializing in web-development especially backend and frontend development, cloud computing, and data-driven applications.  
+I'm a passionate **software-developer** specializing in web-development especially backend and frontend development, cloud computing, and data-driven applications.I am also skilled in mobile programming and test automations.  
 I build scalable and maintainable systems using modern technologies and best practices.
+
 
 ---
 
 ## 🔹 About Me
 
-- 🎓 Computer Science student / recent graduate  
-- 💻 Full-stack development: **Node.js, Express, React, PostgreSQL**  
-- ☁ Cloud & DevOps: **Docker, Docker Compose, Azure (basics)**  
-- 🤖 Interested in **AI, Data, and Automation**  
-- 🔧 Writing **clean code**, implementing **unit tests**, and building **production-ready applications**
+- Computer Science student 
+-  Full-stack development: **Node.js, Express, React, PostgreSQL**  
+-  Cloud & DevOps: **Docker, Docker Compose, Azure (basics)**  
+- Interested in **AI, Data, and Automation**  
+- Writing **clean code**, implementing **unit tests**, and building **production-ready applications**
+-  Mobile Programming: **Kotlin**, **React Native**
 
 ---
 
@@ -61,16 +63,16 @@ A hobby session management system:
 
 | Frontend | Backend | Database | Cloud / DevOps | Testing |
 |----------|--------|---------|----------------|---------|
-| React | Node.js | PostgreSQL | Docker / Docker Compose | Jest |
-| TypeScript | Express | MongoDB | Azure (fundamentals) | Supertest |
+| React | Node.js | PostgreSQL | Docker / Docker Compose | Jest |Java|Kotlin|React Native
+| TypeScript | Express | MongoDB | AzureDevOps | Python |
 | HTML/CSS | REST APIs | SQL | CI/CD (GitHub Actions) | Integration tests |
 
 ---
 
 ## 🔹 How to Reach Me
 
-- Email: **[your-email@example.com]**  
-- LinkedIn: **[your LinkedIn profile link]**  
+- Email: **[ifeoogungbe@gmail.com]**  
+- LinkedIn: **www.linkedin.com/in/ifeoluwa-ogungbemi-39083b363**  
 - GitHub: **https://github.com/Ifeoluwaexam2025**
 
 ---
